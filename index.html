@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mi Aplicación | Power BI</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(145deg, #101c35, #172e50, #243f64);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.app {
+    width: 100%;
+    max-width: 390px;
+    min-height: 650px;
+    background: #f5f7fb;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.35);
+    position: relative;
+}
+
+/* ENCABEZADO */
+
+.header {
+    background: linear-gradient(135deg, #102a43, #1e4976);
+    padding: 35px 25px 65px;
+    color: white;
+    text-align: center;
+    border-radius: 0 0 35px 35px;
+}
+
+.logo {
+    width: 65px;
+    height: 65px;
+    background: rgba(255,255,255,0.13);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 18px;
+    font-size: 32px;
+}
+
+.header h1 {
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.header p {
+    font-size: 13px;
+    color: #d8e6f5;
+    line-height: 1.5;
+}
+
+/* CONTENIDO */
+
+.content {
+    padding: 25px;
+    margin-top: -35px;
+}
+
+/* TARJETA */
+
+.card {
+    background: white;
+    border-radius: 22px;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.report-icon {
+    width: 75px;
+    height: 75px;
+    background: #fff4d6;
+    border-radius: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 18px;
+    font-size: 38px;
+}
+
+.card h2 {
+    font-size: 19px;
+    color: #18334f;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #718096;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* BOTÓN PRINCIPAL */
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 17px;
+    background: linear-gradient(135deg, #f2b705, #e99a00);
+    color: #182c42;
+    font-size: 15px;
+    font-weight: 800;
+    text-decoration: none;
+    border-radius: 14px;
+    transition: all 0.3s ease;
+    box-shadow: 0 7px 18px rgba(233,154,0,0.25);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(233,154,0,0.35);
+}
+
+/* INFORMACIÓN */
+
+.info {
+    margin-top: 22px;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px 5px;
+}
+
+.info-item {
+    text-align: center;
+}
+
+.info-item span {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.info-item p {
+    font-size: 11px;
+    color: #718096;
+}
+
+/* PIE DE PÁGINA */
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #9aa7b5;
+    font-size: 11px;
+    margin-top: 15px;
+}
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    color: #159957;
+    margin-top: 12px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background: #22c55e;
+    border-radius: 50%;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 420px) {
+    body {
+        padding: 0;
+        background: #f5f7fb;
+    }
+
+    .app {
+        min-height: 100vh;
+        border-radius: 0;
+        box-shadow: none;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- ENCABEZADO -->
+
+    <header class="header">
+
+        <div class="logo">
+            📊
+        </div>
+
+        <h1>Portal de Información</h1>
+
+        <p>
+            Consulta y visualiza información
+            desde una experiencia sencilla y dinámica.
+        </p>
+
+    </header>
+
+
+    <!-- CONTENIDO -->
+
+    <main class="content">
+
+        <section class="card">
+
+            <div class="report-icon">
+                📈
+            </div>
+
+            <h2>Panel de Power BI</h2>
+
+            <p>
+                Accede a nuestro tablero interactivo
+                y consulta los indicadores, estadísticas
+                y resultados de manera rápida y sencilla.
+            </p>
+
+            <!-- BOTÓN DE ACCESO -->
+
+            <a
+                class="btn"
+                href="https://app.powerbi.com/view?r=eyJrIjoiNTlmYzUzZDAtNWIzNS00MmYxLWEwZjQtZTgwYzQ3OTNkOTg5IiwidCI6ImIwMzY0YmM1LTNiZmUtNDg2NC1hMmVkLTNlYmI2OGM2MDhhZCIsImMiOjR9"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <span>📊</span>
+                ABRIR INFORME
+
+            </a>
+
+            <div class="status">
+                <span class="dot"></span>
+                Plataforma disponible
+            </div>
+
+        </section>
+
+
+        <!-- CARACTERÍSTICAS -->
+
+        <section class="info">
+
+            <div class="info-item">
+                <span>📱</span>
+                <p>Acceso móvil</p>
+            </div>
+
+            <div class="info-item">
+                <span>📊</span>
+                <p>Datos visuales</p>
+            </div>
+
+            <div class="info-item">
+                <span>⚡</span>
+                <p>Acceso rápido</p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer class="footer">
+
+        Aplicación de consulta de información
+
+        <br>
+
+        © 2026 - Todos los derechos reservados
+
+    </footer>
+
+</div>
+
+</body>
+</html>
