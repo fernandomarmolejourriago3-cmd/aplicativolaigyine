@@ -34,7 +34,7 @@ body {
     background: linear-gradient(145deg, #101c35, #172e50, #243f64);
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: flex-start;
     padding: 20px;
 }
 
@@ -42,7 +42,7 @@ body {
 
 .app {
     width: 100%;
-    max-width: 390px;
+    max-width: 1200px;
     min-height: 650px;
     background: #f5f7fb;
     border-radius: 30px;
@@ -97,7 +97,7 @@ body {
 .card {
     background: white;
     border-radius: 22px;
-    padding: 25px 15px;
+    padding: 25px 25px;
     text-align: center;
     box-shadow: 0 8px 25px rgba(0,0,0,0.08);
 }
@@ -131,10 +131,11 @@ body {
 
 .powerbi-container {
     width: 100%;
-    height: 636px;
+    height: 750px;
     overflow: hidden;
     border-radius: 12px;
     background: #f5f7fb;
+    position: relative;
 }
 
 .powerbi-container iframe {
@@ -194,7 +195,34 @@ body {
     border-radius: 50%;
 }
 
-/* RESPONSIVE */
+/* TABLET */
+
+@media(max-width: 768px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .app {
+        max-width: 100%;
+        border-radius: 20px;
+    }
+
+    .content {
+        padding: 15px;
+    }
+
+    .card {
+        padding: 20px 12px;
+    }
+
+    .powerbi-container {
+        height: 750px;
+    }
+
+}
+
+/* CELULARES */
 
 @media(max-width: 420px) {
 
@@ -204,14 +232,18 @@ body {
     }
 
     .app {
+        width: 100%;
+        max-width: 100%;
         min-height: 100vh;
         border-radius: 0;
         box-shadow: none;
     }
 
     .powerbi-container {
-        height: 636px;
+        width: 100%;
+        height: 750px;
     }
+
 }
 
 </style>
@@ -257,7 +289,7 @@ body {
                 y resultados de manera rápida y sencilla.
             </p>
 
-            <!-- INFORME POWER BI INTEGRADO -->
+            <!-- INFORME POWER BI -->
 
             <div class="powerbi-container">
 
