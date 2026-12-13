@@ -4,19 +4,19 @@
 
 <link rel="manifest" href="./manifest.json">
 
-<meta name="theme-color" content="#102a43">
+<meta name="theme-color" content="#B9A0D0">
 
 <meta name="apple-mobile-web-app-capable" content="yes">
 
-<meta name="apple-mobile-web-app-status-bar-style"
-      content="default">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 
-<link rel="apple-touch-icon"
-      href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Mi Aplicación | Power BI</title>
+<title>Seguimiento de Citas | Laigyine</title>
 
 <style>
 
@@ -29,7 +29,7 @@
 
 body {
     min-height: 100vh;
-    background: linear-gradient(145deg, #101c35, #172e50, #243f64);
+    background: linear-gradient(145deg, #E8DDF0, #DCCBEA, #CDB8DF);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -42,17 +42,17 @@ body {
     width: 100%;
     max-width: 390px;
     min-height: 650px;
-    background: #f5f7fb;
+    background: #F9F6FC;
     border-radius: 30px;
     overflow: hidden;
-    box-shadow: 0 25px 60px rgba(0,0,0,0.35);
+    box-shadow: 0 25px 60px rgba(80,50,100,0.20);
     position: relative;
 }
 
 /* ENCABEZADO */
 
 .header {
-    background: linear-gradient(135deg, #102a43, #1e4976);
+    background: linear-gradient(135deg, #A98BC5, #C4A9D8, #D5BFE5);
     padding: 35px 25px 65px;
     color: white;
     text-align: center;
@@ -62,7 +62,7 @@ body {
 .logo {
     width: 65px;
     height: 65px;
-    background: rgba(255,255,255,0.13);
+    background: rgba(255,255,255,0.22);
     border-radius: 20px;
     display: flex;
     justify-content: center;
@@ -79,7 +79,7 @@ body {
 
 .header p {
     font-size: 13px;
-    color: #d8e6f5;
+    color: #FFFFFF;
     line-height: 1.5;
 }
 
@@ -97,13 +97,13 @@ body {
     border-radius: 22px;
     padding: 25px 20px;
     text-align: center;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    box-shadow: 0 8px 25px rgba(80,50,100,0.08);
 }
 
 .report-icon {
     width: 75px;
     height: 75px;
-    background: #fff4d6;
+    background: #F0E5F7;
     border-radius: 22px;
     display: flex;
     justify-content: center;
@@ -114,13 +114,13 @@ body {
 
 .card h2 {
     font-size: 19px;
-    color: #18334f;
+    color: #634879;
     margin-bottom: 12px;
 }
 
 .card p {
     font-size: 13px;
-    color: #718096;
+    color: #887A95;
     line-height: 1.6;
     margin-bottom: 25px;
 }
@@ -134,19 +134,19 @@ body {
     gap: 10px;
     width: 100%;
     padding: 17px;
-    background: linear-gradient(135deg, #f2b705, #e99a00);
-    color: #182c42;
+    background: linear-gradient(135deg, #DCC4E8, #C4A5D9);
+    color: #50365F;
     font-size: 15px;
     font-weight: 800;
     text-decoration: none;
     border-radius: 14px;
     transition: all 0.3s ease;
-    box-shadow: 0 7px 18px rgba(233,154,0,0.25);
+    box-shadow: 0 7px 18px rgba(150,110,175,0.20);
 }
 
 .btn:hover {
     transform: translateY(-3px);
-    box-shadow: 0 10px 22px rgba(233,154,0,0.35);
+    box-shadow: 0 10px 22px rgba(150,110,175,0.30);
 }
 
 /* INFORMACIÓN */
@@ -170,7 +170,7 @@ body {
 
 .info-item p {
     font-size: 11px;
-    color: #718096;
+    color: #887A95;
 }
 
 /* PIE DE PÁGINA */
@@ -178,7 +178,7 @@ body {
 .footer {
     text-align: center;
     padding: 20px;
-    color: #9aa7b5;
+    color: #A99BB3;
     font-size: 11px;
     margin-top: 15px;
 }
@@ -202,9 +202,10 @@ body {
 /* RESPONSIVE */
 
 @media(max-width: 420px) {
+
     body {
         padding: 0;
-        background: #f5f7fb;
+        background: #F9F6FC;
     }
 
     .app {
@@ -212,6 +213,7 @@ body {
         border-radius: 0;
         box-shadow: none;
     }
+
 }
 
 </style>
@@ -226,14 +228,16 @@ body {
     <header class="header">
 
         <div class="logo">
-            📊
+            💅
         </div>
 
-        <h1>Portal de Información</h1>
+        <h1>Seguimiento de Citas de Uñas</h1>
 
         <p>
-            Consulta y visualiza información
-            desde una experiencia sencilla y dinámica.
+            Gestiona y consulta tus citas de manicura.
+            Realiza seguimiento a las reservas,
+            confirmaciones y disponibilidad de horarios
+            de manera rápida y sencilla.
         </p>
 
     </header>
@@ -246,15 +250,16 @@ body {
         <section class="card">
 
             <div class="report-icon">
-                📈
+                💅
             </div>
 
-            <h2>Panel de Power BI</h2>
+            <h2>Panel de Seguimiento de Citas</h2>
 
             <p>
-                Accede a nuestro tablero interactivo
-                y consulta los indicadores, estadísticas
-                y resultados de manera rápida y sencilla.
+                Accede a tu tablero interactivo y consulta
+                las citas programadas, indicadores,
+                estadísticas y estados de tus reservas
+                de manera rápida y sencilla.
             </p>
 
             <!-- BOTÓN DE ACCESO -->
@@ -283,18 +288,18 @@ body {
         <section class="info">
 
             <div class="info-item">
-                <span>📱</span>
-                <p>Acceso móvil</p>
+                <span>💅</span>
+                <p>Servicios</p>
             </div>
 
             <div class="info-item">
-                <span>📊</span>
-                <p>Datos visuales</p>
+                <span>📅</span>
+                <p>Reservas</p>
             </div>
 
             <div class="info-item">
-                <span>⚡</span>
-                <p>Acceso rápido</p>
+                <span>✨</span>
+                <p>Seguimiento</p>
             </div>
 
         </section>
@@ -306,7 +311,7 @@ body {
 
     <footer class="footer">
 
-        Aplicación de consulta de información
+        Plataforma de seguimiento y gestión de citas
 
         <br>
 
@@ -315,12 +320,22 @@ body {
     </footer>
 
 </div>
+
+<!-- SERVICE WORKER -->
+
 <script>
+
 if ("serviceWorker" in navigator) {
+
     window.addEventListener("load", () => {
+
         navigator.serviceWorker.register("./service-worker.js");
+
     });
+
 }
+
 </script>
+
 </body>
 </html>
